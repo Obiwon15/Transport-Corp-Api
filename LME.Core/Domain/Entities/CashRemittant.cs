@@ -1,0 +1,17 @@
+﻿using LME.Core.Entities.Common;
+using LME.Core.Entities.Enums;
+using System;
+
+namespace LME.Core.Entities
+{
+    public class CashRemittant: AuditedEntity<Guid>
+    {
+        public string Ticketer { get; set; }
+        public string Accountant { get; set; }
+        public double Amount { get; set; }
+        public int TerminalId { get; set; }
+        public virtual Terminal Terminal { get; set; }
+        public AccountingStatus AccountingStatus { get; set; }
+        public string AuthorisedBy { get; set; }
+    }
+}

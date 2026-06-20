@@ -1,0 +1,12 @@
+﻿using LME.Core.Entities.Common;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace LME.Core.Domain.Entities
+{
+    public class Mechanic : FullAuditedEntity
+    {
+        public string Name { get; set; }
+    }
+}

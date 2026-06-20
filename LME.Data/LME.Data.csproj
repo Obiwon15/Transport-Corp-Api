@@ -1,0 +1,122 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp2.2</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <WarningLevel>0</WarningLevel>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningsAsErrors />
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="efCore\Mapping\PartnerApplicationConfig.cs" />
+    <Compile Remove="efCore\Mapping\PartnerConfig.cs" />
+    <Compile Remove="efCore\Mapping\PartnerEnquiryConfig.cs" />
+    <Compile Remove="efCore\Mapping\PartnersWalletConfig.cs" />
+    <Compile Remove="efCore\Mapping\PartnersWalletTransactionConfig.cs" />
+    <Compile Remove="efCore\Mapping\UserRoleConfig.cs" />
+    <Compile Remove="Migrations\20190210123823_RemovedCustomer.cs" />
+    <Compile Remove="Migrations\20190511014920_Sp_SalesByBus.cs" />
+    <Compile Remove="Migrations\20190701082441_franchise.cs" />
+    <Compile Remove="Migrations\20190911153848_update-blowtrip.cs" />
+    <Compile Remove="Migrations\20190911153848_update-blowtrip.Designer.cs" />
+    <Compile Remove="Migrations\20190911154935_update-blowtrip1.cs" />
+    <Compile Remove="Migrations\20190911154935_update-blowtrip1.Designer.cs" />
+    <Compile Remove="Migrations\20190925093220_DifferntiateNewAndOldCustomerDiscount.cs" />
+    <Compile Remove="Migrations\20190925093220_DifferntiateNewAndOldCustomerDiscount.Designer.cs" />
+    <Compile Remove="Migrations\20191007103948_addMtu.cs" />
+    <Compile Remove="Migrations\20191007103948_addMtu.Designer.cs" />
+    <Compile Remove="Migrations\20191009083321_addVehicleAllocationTable.cs" />
+    <Compile Remove="Migrations\20191009083321_addVehicleAllocationTable.Designer.cs" />
+    <Compile Remove="Migrations\20191017114807_AddPurchaseDate2.cs" />
+    <Compile Remove="Migrations\20191017114807_AddPurchaseDate2.Designer.cs" />
+    <Compile Remove="Migrations\20191023095721_MtuPhoto2.cs" />
+    <Compile Remove="Migrations\20191023095721_MtuPhoto2.Designer.cs" />
+    <Compile Remove="Migrations\20191029114916_hirepassengers.cs" />
+    <Compile Remove="Migrations\20191029114916_hirepassengers.Designer.cs" />
+    <Compile Remove="Migrations\20191029123445_hirepassengers.cs" />
+    <Compile Remove="Migrations\20191029123445_hirepassengers.Designer.cs" />
+    <Compile Remove="Migrations\20191029123749_hirepassengerss.cs" />
+    <Compile Remove="Migrations\20191029123749_hirepassengerss.Designer.cs" />
+    <Compile Remove="Migrations\20191105113427_HireBustNDetailtbl.cs" />
+    <Compile Remove="Migrations\20191105113427_HireBustNDetailtbl.Designer.cs" />
+    <Compile Remove="Migrations\20200108101900_adddeparturetermina.cs" />
+    <Compile Remove="Migrations\20200108101900_adddeparturetermina.Designer.cs" />
+    <Compile Remove="Migrations\20200311122431_generalTransTable.cs" />
+    <Compile Remove="Migrations\20200311122431_generalTransTable.Designer.cs" />
+    <Compile Remove="Migrations\20200325185655_x.cs" />
+    <Compile Remove="Migrations\20200325185655_x.Designer.cs" />
+    <Compile Remove="Migrations\20200325191011_x.cs" />
+    <Compile Remove="Migrations\20200325191011_x.Designer.cs" />
+    <Compile Remove="Migrations\20200907104137_initAgain.cs" />
+    <Compile Remove="Migrations\20200907104137_initAgain.Designer.cs" />
+    <Compile Remove="Migrations\20200907115925_add_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907115925_add_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907135329_remove_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907135329_remove_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907140641_add_CompanyInfoId_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907140641_add_CompanyInfoId_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907140851_add_CompanyInfoId_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907140851_add_CompanyInfoId_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907141206_add_CompanyInfoId_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907141206_add_CompanyInfoId_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907141406_add_CompanyInfoId_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907141406_add_CompanyInfoId_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907142016_add_Company_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907142016_add_Company_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907142852_add_Company_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907142852_add_Company_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200907143356_add_rolesDescription_to_roles_table.cs" />
+    <Compile Remove="Migrations\20200907143356_add_rolesDescription_to_roles_table.Designer.cs" />
+    <Compile Remove="Migrations\20200909075859_add_company_to_aspnetusers.cs" />
+    <Compile Remove="Migrations\20200909075859_add_company_to_aspnetusers.Designer.cs" />
+    <Compile Remove="Migrations\20200909080053_add_company_to_aspnetusers.cs" />
+    <Compile Remove="Migrations\20200909080053_add_company_to_aspnetusers.Designer.cs" />
+    <Compile Remove="Migrations\20200928073056_addVendor.cs" />
+    <Compile Remove="Migrations\20200928073056_addVendor.Designer.cs" />
+    <Compile Remove="Migrations\20200928081002_addVendorTypes.cs" />
+    <Compile Remove="Migrations\20200928081002_addVendorTypes.Designer.cs" />
+    <Compile Remove="Migrations\20200928082536_addVendorTypes.cs" />
+    <Compile Remove="Migrations\20200928082536_addVendorTypes.Designer.cs" />
+    <Compile Remove="Migrations\20200928090905_addVendorInformation.cs" />
+    <Compile Remove="Migrations\20200928090905_addVendorInformation.Designer.cs" />
+    <Compile Remove="Migrations\20200928105551_addAccountStatuses.cs" />
+    <Compile Remove="Migrations\20200928105551_addAccountStatuses.Designer.cs" />
+    <Compile Remove="Migrations\20201009115913_addInventoryModel.cs" />
+    <Compile Remove="Migrations\20201009115913_addInventoryModel.Designer.cs" />
+    <Compile Remove="Migrations\20201012114337_addInventoryIssueAndRequest.cs" />
+    <Compile Remove="Migrations\20201012114337_addInventoryIssueAndRequest.Designer.cs" />
+    <Compile Remove="Migrations\20201012125405_addInventoryRequests.cs" />
+    <Compile Remove="Migrations\20201012125405_addInventoryRequests.Designer.cs" />
+    <Compile Remove="Migrations\20201012151304_addDepartments.cs" />
+    <Compile Remove="Migrations\20201012151304_addDepartments.Designer.cs" />
+    <Compile Remove="Migrations\20201014131009_addMechanic.cs" />
+    <Compile Remove="Migrations\20201014131009_addMechanic.Designer.cs" />
+    <Compile Remove="Migrations\20201024184509_addMaintenanceRequest.cs" />
+    <Compile Remove="Migrations\20201024184509_addMaintenanceRequest.Designer.cs" />
+    <Compile Remove="Migrations\20201116130224_addMechanicAndItems.cs" />
+    <Compile Remove="Migrations\20201116130224_addMechanicAndItems.Designer.cs" />
+    <Compile Remove="Migrations\20201130095337_AddCompanyTypeInInvReq.cs" />
+    <Compile Remove="Migrations\20201130095337_AddCompanyTypeInInvReq.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="appsettings.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="2.2.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="2.2.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="2.2.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="2.2.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" Version="2.2.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="2.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LME.Core\LME.Core.csproj" />
+  </ItemGroup>
+
+</Project>
